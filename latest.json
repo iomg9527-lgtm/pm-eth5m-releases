@@ -1,0 +1,13 @@
+{
+  "version": "2.6.0",
+  "git_sha": "80643ba",
+  "published_at_utc": "2026-12-25T16:41:52Z",
+  "notes": "1. 新增 [U] 主动在线热升级与 pm-eth5m-bot upgrade 命令 (SHA-256 完整性校验 + Windows 原地原子热替换自动重启)\n2. 新增启动零冗余缓存清扫器 (.exe.old/.tmp 自动回收，钱包与 SQLite 账本 100% 无损保留) 与构建指纹 (v2.6.0#80643ba)\n3. 包含 Polymarket CLOB V2/V3 FAK 市价单 2/4 位小数精度修复与 [W] 钱包状态即时刷新",
+  "windows_x64": {
+    "exe_url": "https://github.com/iomg9527-lgtm/pm-eth5m-releases/raw/refs/tags/v2.6.0/pm-eth5m-bot.exe",
+    "exe_sha256": "4a31872c4fbf819028896e715bf6db1636d70804946b24c225dffe3b059547e7",
+    "exe_size_bytes": 25478588,
+    "setup_url": "https://github.com/iomg9527-lgtm/pm-eth5m-releases/raw/refs/tags/v2.6.0/pm-eth5m-bot-setup-v2.6.0.exe",
+    "setup_sha256": "4385a0c0536bd423e386a8c289b700c4b4e6a0194e8af85b50d5a5a150d08076"
+  }
+}
