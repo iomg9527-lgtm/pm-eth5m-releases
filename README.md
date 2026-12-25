@@ -6,9 +6,10 @@ Official precompiled Windows 64-bit standalone releases and SHA-256 verified onl
 
 ## Latest Release: `v2.6.0`
 
-- **First-Time Installer (Recommended)**: [`pm-eth5m-bot-setup-v2.6.0.exe`](https://github.com/iomg9527-lgtm/pm-eth5m-releases/releases/latest/download/pm-eth5m-bot-setup-v2.6.0.exe)
-- **Portable Executable**: [`pm-eth5m-bot.exe`](https://github.com/iomg9527-lgtm/pm-eth5m-releases/releases/latest/download/pm-eth5m-bot.exe)
-- **Checksums**: [`SHA256SUMS.txt`](https://github.com/iomg9527-lgtm/pm-eth5m-releases/releases/latest/download/SHA256SUMS.txt)
+- **First-Time Installer (Recommended)**: [`pm-eth5m-bot-setup-v2.6.0.exe`](https://github.com/iomg9527-lgtm/pm-eth5m-releases/raw/refs/tags/v2.6.0/pm-eth5m-bot-setup-v2.6.0.exe)
+- **Portable ZIP Bundle**: [`pm-eth5m-bot-v2.6.0-windows-x64-portable.zip`](https://github.com/iomg9527-lgtm/pm-eth5m-releases/raw/refs/tags/v2.6.0/pm-eth5m-bot-v2.6.0-windows-x64-portable.zip)
+- **Standalone Executable**: [`pm-eth5m-bot.exe`](https://github.com/iomg9527-lgtm/pm-eth5m-releases/raw/refs/tags/v2.6.0/pm-eth5m-bot.exe)
+- **Checksums**: [`SHA256SUMS.txt`](https://github.com/iomg9527-lgtm/pm-eth5m-releases/raw/refs/tags/v2.6.0/SHA256SUMS.txt)
 
 ## Active In-App Online Self-Upgrade (`v2.6.0+`)
 
