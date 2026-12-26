@@ -4,12 +4,12 @@ Official precompiled Windows 64-bit standalone releases and SHA-256 verified onl
 
 > **Note**: Core quantitative strategy and execution engine source code are proprietary and closed-source. This repository hosts checksummed binary releases and `latest.json` update metadata only.
 
-## Latest Release: `Ver.2.8.1` (`v2.8.1`)
+## Latest Release: `Ver.2.8.2` (`v2.8.2`)
 
-- **First-Time Installer (Recommended)**: [`pm-eth5m-bot-setup-v2.8.1.exe`](https://github.com/iomg9527-lgtm/pm-eth5m-releases/raw/refs/tags/v2.8.1/pm-eth5m-bot-setup-v2.8.1.exe)
-- **Portable ZIP Bundle**: [`pm-eth5m-bot-v2.8.1-windows-x64-portable.zip`](https://github.com/iomg9527-lgtm/pm-eth5m-releases/raw/refs/tags/v2.8.1/pm-eth5m-bot-v2.8.1-windows-x64-portable.zip)
-- **Standalone Executable**: [`pm-eth5m-bot.exe`](https://github.com/iomg9527-lgtm/pm-eth5m-releases/raw/refs/tags/v2.8.1/pm-eth5m-bot.exe)
-- **Checksums**: [`SHA256SUMS.txt`](https://github.com/iomg9527-lgtm/pm-eth5m-releases/raw/refs/tags/v2.8.1/SHA256SUMS.txt)
+- **First-Time Installer (Recommended)**: [`pm-eth5m-bot-setup-v2.8.2.exe`](https://github.com/iomg9527-lgtm/pm-eth5m-releases/raw/refs/tags/v2.8.2/pm-eth5m-bot-setup-v2.8.2.exe)
+- **Portable ZIP Bundle**: [`pm-eth5m-bot-v2.8.2-windows-x64-portable.zip`](https://github.com/iomg9527-lgtm/pm-eth5m-releases/raw/refs/tags/v2.8.2/pm-eth5m-bot-v2.8.2-windows-x64-portable.zip)
+- **Standalone Executable**: [`pm-eth5m-bot.exe`](https://github.com/iomg9527-lgtm/pm-eth5m-releases/raw/refs/tags/v2.8.2/pm-eth5m-bot.exe)
+- **Checksums**: [`SHA256SUMS.txt`](https://github.com/iomg9527-lgtm/pm-eth5m-releases/raw/refs/tags/v2.8.2/SHA256SUMS.txt)
 
 ## Active In-App Online Self-Upgrade (`v2.6.0+`)
 
