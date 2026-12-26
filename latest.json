@@ -1,0 +1,13 @@
+{
+  "version": "2.8.0",
+  "git_sha": "1d094aa",
+  "published_at_utc": "2026-12-26T05:58:40Z",
+  "notes": "1. 全新升级为 Surge for Mac 风格 Windows 64位原生图形桌面客户端 (v2.8.0)，双击直接打开桌面窗口，彻底告别黑框终端界面\n2. 内置 6 大侧栏工作台 (总览看板与局内 00:00→05:00 实时双曲线轨迹图 / 策略与双向 L2 盘口阶梯 / Surge 左右分栏成交流水检视器 / 调参日志与一键导出 UTF-8-BOM CSV / 8项闭环自检 / 专用钱包与设置) 及顶部三段执行模式胶囊 (观察只读 | 模拟自动 | 实盘自动)\n3. 新增 Windows 系统托盘常驻与 Surge 菜单栏风格迷你悬浮看板 (点击关闭默认最小化至托盘保持后台实盘与 05:00 自动赎回)；保持零额外 DLL 单文件架构，已安装 v2.6/v2.7 终端按 [U] -> Enter 即可一键无缝热升级为 v2.8.0 桌面版",
+  "windows_x64": {
+    "exe_url": "https://github.com/iomg9527-lgtm/pm-eth5m-releases/raw/refs/tags/v2.8.0/pm-eth5m-bot.exe",
+    "exe_sha256": "2ebd70a702e5f7fe24f8d608bce069910fc57f91a5e3539f1d414bf7b41e7039",
+    "exe_size_bytes": 28962940,
+    "setup_url": "https://github.com/iomg9527-lgtm/pm-eth5m-releases/raw/refs/tags/v2.8.0/pm-eth5m-bot-setup-v2.8.0.exe",
+    "setup_sha256": "0afb6207454deb90ada52c63c482262856115192d0ecec62f0705b330fb9b4d0"
+  }
+}
