@@ -1,0 +1,13 @@
+{
+  "version": "2.7.0",
+  "git_sha": "8b8c79f",
+  "published_at_utc": "2026-12-26T04:11:51Z",
+  "notes": "1. 新增 [L] 全量调参日志面板与一键导出 UTF-8-BOM CSV (trades_flow / tuning_samples / events_log / tuning_summary，Windows Excel 双击零乱码)\n2. 新增四层微结构评分、双向 L2 盘口安全深度采样与未开仓跳过局 05:00 真实收盘结果自动回填 (支持离线回测调参)\n3. 新增按日脱敏滚动 JSONL 日志 (自动抹除私钥/Token，30天/128MB 容量保护，成交流水永久保留) 与 pm-eth5m-bot logs 命令",
+  "windows_x64": {
+    "exe_url": "https://github.com/iomg9527-lgtm/pm-eth5m-releases/raw/refs/tags/v2.7.0/pm-eth5m-bot.exe",
+    "exe_sha256": "93bc89b824bf7e086f6816616d2e6bb08dd45e53989f3e1e4ec83eca97ad456d",
+    "exe_size_bytes": 25728956,
+    "setup_url": "https://github.com/iomg9527-lgtm/pm-eth5m-releases/raw/refs/tags/v2.7.0/pm-eth5m-bot-setup-v2.7.0.exe",
+    "setup_sha256": "13342eb9fe5d4a9d1d8aed251dac79a1cc44acb6473cb5c0ab8ebeeab00ce325"
+  }
+}
