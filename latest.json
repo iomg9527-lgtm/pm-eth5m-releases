@@ -1,0 +1,13 @@
+{
+  "version": "2.8.2",
+  "git_sha": "0949512",
+  "published_at_utc": "2026-12-26T09:11:27Z",
+  "notes": "1. 实盘量化共识升级 (Ver.2.8.2)：基于实盘盘口微结构回测优化，默认启用纯 ★S级 主力顺势信号、提高吃单共识区间至 78.0~92.0¢ (拦截 65~77¢ 逆向选择陷阱)、收紧黄金开仓窗至 >=120s (03:30–02:00)\n2. 新增庄家盘口共识门控 (MM Consensus Guard)：当盘口 <85.0¢ 且本地模型胜率高于卖一盘口 >8.0¢ 时自动识别并拦截逆向选择诱多盘口 (SKIP_MM_DIVERGENCE)；A级信号强制要求 15m 宏观顺势\n3. 【专用钱包与设置】新增可视化策略调参面板 (最低/最高吃单价、开仓截止秒数、庄家背离上限、★S/★A 等级开关)，支持保存热重载生效；旧版配置首次启动自动平滑迁移至 Ver.2.8.2 最优参数",
+  "windows_x64": {
+    "exe_url": "https://github.com/iomg9527-lgtm/pm-eth5m-releases/raw/refs/tags/v2.8.2/pm-eth5m-bot.exe",
+    "exe_sha256": "dd1e8b7d3c0e38426a9ce2d65b66e26358a48a0dfd3d09bebbc75ed12610764f",
+    "exe_size_bytes": 29087432,
+    "setup_url": "https://github.com/iomg9527-lgtm/pm-eth5m-releases/raw/refs/tags/v2.8.2/pm-eth5m-bot-setup-v2.8.2.exe",
+    "setup_sha256": "726ec81b3c941be1b6b804442b591b5b7a1b32acfb604fdb148bb424c2e30ba6"
+  }
+}
