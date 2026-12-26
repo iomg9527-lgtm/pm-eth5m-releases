@@ -1,0 +1,13 @@
+{
+  "version": "2.8.1",
+  "git_sha": "be89b11",
+  "published_at_utc": "2026-12-26T07:29:50Z",
+  "notes": "1. 全新升级 Raven Analytics 品牌视觉与银锋红眼乌鸦多分辨率桌面图标 (16/20/24/32/48/64/256px DPI 原生锐利适配)\n2. 客户端窗口标题栏、系统托盘悬浮提示、状态栏与应用列表统一升级为 Raven Analytics | Polymarket | ETH/USD | 5Min Ver.2.8.1\n3. 优化实盘启动确认横幅自动刷新体验；v2.8.0 用户直接点击窗口左上角版本胶囊即可 3 秒一键在线热升级",
+  "windows_x64": {
+    "exe_url": "https://github.com/iomg9527-lgtm/pm-eth5m-releases/raw/refs/tags/v2.8.1/pm-eth5m-bot.exe",
+    "exe_sha256": "3b11d087d167a37070ea61c4c511d0377c66e28abf2ab9e466ea937a32b8f570",
+    "exe_size_bytes": 29062344,
+    "setup_url": "https://github.com/iomg9527-lgtm/pm-eth5m-releases/raw/refs/tags/v2.8.1/pm-eth5m-bot-setup-v2.8.1.exe",
+    "setup_sha256": "edda461b7ac73cdc2bae20029016a4b83647ec24ffc64b4da66a6aefa5b6eddb"
+  }
+}

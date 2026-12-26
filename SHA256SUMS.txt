@@ -1,0 +1,4 @@
+3b11d087d167a37070ea61c4c511d0377c66e28abf2ab9e466ea937a32b8f570  pm-eth5m-bot.exe
+edda461b7ac73cdc2bae20029016a4b83647ec24ffc64b4da66a6aefa5b6eddb  pm-eth5m-bot-setup-v2.8.1.exe
+a2d0f18b04dd1d4cbf6db1602b26680b3bb9bfe2ee11f99d110cf62838c6b66b  pm-eth5m-bot-v2.8.1-windows-x64-portable.zip
+8a60e2f0809d27c7f07837b90851b44416d09c431fbf4ad1851a70d7e22d2369  latest.json
