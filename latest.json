@@ -1,0 +1,16 @@
+{
+  "version": "2.9.1",
+  "git_sha": "e3c62dd",
+  "published_at_utc": "2026-12-27T06:36:18Z",
+  "notes": "1. 热更新与分发源全面升级为日本东京极速主节点 (Ver.2.9.1)：默认优先直连 polymarket.ravenanaly.net 极速节点（免挂代理 1~3 秒满速拉取），并保留 GitHub Releases 自动容灾双源兜底\n2. 新增官方永久极速下载入口 (https://polymarket.ravenanaly.net/download)，新终端可一键满速下载最新 Setup 安装包\n3. 包含硬件 ID 双模授权引擎、每日 5 次免费实盘体验及平仓/急停/05:00 自动赎回零拦截安全保障",
+  "windows_x64": {
+    "exe_url": "https://polymarket.ravenanaly.net/updates/pm-eth5m-bot.exe",
+    "exe_sha256": "c22fc386c6f609270adde7a91686c36e45031040ee1970d7d9e057cab0aba6d3",
+    "exe_size_bytes": 29745445,
+    "fallback_exe_urls": [
+      "https://github.com/iomg9527-lgtm/pm-eth5m-releases/raw/refs/tags/v2.9.1/pm-eth5m-bot.exe"
+    ],
+    "setup_url": "https://polymarket.ravenanaly.net/updates/pm-eth5m-bot-setup-v2.9.1.exe",
+    "setup_sha256": "160a4ee8b0587d1dc3ed2700dc589dead1b40987268439df526639814d5d67e6"
+  }
+}
