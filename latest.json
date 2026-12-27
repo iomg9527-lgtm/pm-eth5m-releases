@@ -1,0 +1,13 @@
+{
+  "version": "2.9.0",
+  "git_sha": "abac8d6",
+  "published_at_utc": "2026-12-27T05:10:02Z",
+  "notes": "1. 新增设备唯一硬件 ID 与双模授权系统 (Ver.2.9.0)：自动根据本机硬件环境生成 RAVEN-XXXX-XXXX-XXXX 唯一标识，观察只读与模拟自动永久免费，免费体验版每日赠送 5 次实盘自动开仓\n2. 【专用钱包与设置】新增硬件 ID 一键复制与 Ed25519 数字签名专属授权激活面板，支持云端远程下发权限或离线 RAVEN1 激活码解锁不限次实盘与更高单笔投注额度\n3. 资金安全铁律保障：即使当日免费实盘额度用完或授权到期，到点 05:00 自动结算赎回、一键平仓、紧急停止与解封装提现功能永不受限",
+  "windows_x64": {
+    "exe_url": "https://github.com/iomg9527-lgtm/pm-eth5m-releases/raw/refs/tags/v2.9.0/pm-eth5m-bot.exe",
+    "exe_sha256": "597cb9cbf897da6db9915716c628822c69af975f5647b935273c9bcc749d956f",
+    "exe_size_bytes": 29721893,
+    "setup_url": "https://github.com/iomg9527-lgtm/pm-eth5m-releases/raw/refs/tags/v2.9.0/pm-eth5m-bot-setup-v2.9.0.exe",
+    "setup_sha256": "d34b6b01b720c9d497304453e6ed21ef2a1c9142d113c31bb155a8492605c28c"
+  }
+}
